@@ -10,6 +10,7 @@
 - Improved "default font" handling.
 
 API: 5.66
+
 Based on novelibre 5.66.8
 
 
@@ -21,6 +22,7 @@ Based on novelibre 5.66.8
 - Optimized the window title.
 
 API: 5.66
+
 Based on novelibre 5.66.1
 
 
@@ -30,6 +32,7 @@ Based on novelibre 5.66.1
 - Refactored the code for better maintainability.
 
 API: 5.63
+
 Based on novelibre 5.65.2
 
 
@@ -38,6 +41,7 @@ Based on novelibre 5.65.2
 - Fixed a bug where the editor window cannot be closed when containing malformed XML.
 
 API: 5.63
+
 Based on novelibre 5.65.2
 
 
@@ -46,6 +50,7 @@ Based on novelibre 5.65.2
 - Replaced tk color names with hex triple strings.
 
 API: 5.63
+
 Based on novelibre 5.64.4
 
 
@@ -54,6 +59,7 @@ Based on novelibre 5.64.4
 - Changed the START_EDITOR keyboard shortcut in order not to interfere with novelibre QUIT_PROGRAM.
 
 API: 5.63
+
 Based on novelibre 5.64.0
 
 
@@ -63,6 +69,7 @@ Based on novelibre 5.64.0
 - Refactored the code
 
 API: 5.63
+
 Based on novelibre 5.63.2
 
 
@@ -75,6 +82,7 @@ Based on novelibre 5.63.2
 - Refactored the code for better maintainability.
 
 API: 5.50
+
 Based on novelibre 5.54.4
 
 
@@ -84,6 +92,7 @@ Based on novelibre 5.54.4
 - Minor refactoring. 
 
 API: 5.50
+
 Based on novelibre 5.53.4
 
 
@@ -94,6 +103,7 @@ Based on novelibre 5.53.4
 - Removed dead code. 
 
 API: 5.50
+
 Based on novelibre 5.51.2
 
 
@@ -102,6 +112,7 @@ Based on novelibre 5.51.2
 - Refactored the code for better maintainability.
 
 API: 5.50
+
 Based on novelibre 5.50.0
 
 
@@ -111,6 +122,7 @@ Based on novelibre 5.50.0
 - Using the menu methods provided with novelibre 5.44.
 
 API: 5.44
+
 Based on novelibre 5.44.4
 
 
@@ -119,6 +131,7 @@ Based on novelibre 5.44.4
 - Using novelibre's word counter strategy.
 
 API: 5.30
+
 Based on novelibre 5.30.0
 
 
@@ -127,6 +140,7 @@ Based on novelibre 5.30.0
 - Added/changed icons.
 
 API: 5.27
+
 Based on novelibre 5.29.7
 
 
@@ -140,6 +154,7 @@ Update for novelibre 5.27.
 - Processing Section.viewpoint.
 
 API: 5.27
+
 Based on novelibre 5.27.3
 
 
@@ -149,6 +164,7 @@ Based on novelibre 5.27.3
   Reintegrated the controller mixin class into the view class.
 
 API: 5.17
+
 Based on novelibre 5.26.1
 
 ### Version 5.2.3
@@ -156,6 +172,7 @@ Based on novelibre 5.26.1
 - Prevent flickering when opening the window.
 
 API: 5.17
+
 Based on novelibre 5.24.3
 
 ### Version 5.2.2
@@ -163,6 +180,7 @@ Based on novelibre 5.24.3
 - Making sure that the editor window position doesn't change when reopening.
 
 API: 5.17
+
 Based on novelibre 5.24.3
 
 ### Version 5.2.1
@@ -170,6 +188,7 @@ Based on novelibre 5.24.3
 - Updated the messaging.
 
 API: 5.17
+
 Based on novelibre 5.17.3
 
 ### Version 5.1.1
@@ -177,6 +196,7 @@ Based on novelibre 5.17.3
 - Made the XML tag color configurable.
 
 API: 5.0
+
 Based on novelibre 5.1.3
 
 ### Version 5.1.0
@@ -184,6 +204,7 @@ Based on novelibre 5.1.3
 Colorizing XML tags.
 
 API: 5.0
+
 Based on novelibre 5.1.3
 
 ### Version 5.0.5
@@ -195,6 +216,7 @@ Library update:
 - Refactor the code for better maintainability.
 
 API: 5.0
+
 Based on novelibre 5.0.28
 
 ### Version 4.6.2
@@ -208,6 +230,7 @@ Refactor the code for better maintainability:
 - Restore the names of settings and options from version 4.5.3.
 
 Compatibility: novelibre 4.6 API
+
 Based on novxlib 5.0.0
 
 ### Version 4.6.1
@@ -216,6 +239,7 @@ Based on novxlib 5.0.0
 - Fix a regression from version 4.5.4 where the geometry information is lost on closing the editor window.
 
 Compatibility: novelibre 4.6 API
+
 Based on novxlib 4.7.1
 
 ### Version 4.6.0
@@ -223,6 +247,7 @@ Based on novxlib 4.7.1
 - Reading the editor color settings from the configuration file.
 
 Compatibility: novelibre 4.6 API
+
 Based on novxlib 4.7.1
 
 ### Version 4.5.4
@@ -230,6 +255,7 @@ Based on novxlib 4.7.1
 - Prevent the same section from being loaded in more than one editor window at the same time. 
 
 Compatibility: novelibre 4.6 API
+
 Based on novxlib 4.7.1
 
 ### Version 4.5.3
@@ -238,6 +264,7 @@ Refactor:
 - Move platform selector and keyboard settings into the new platform_settings module.
 
 Compatibility: novelibre 4.6 API
+
 Based on novxlib 4.6.4
 
 ### Version 4.5.2
@@ -245,6 +272,7 @@ Based on novxlib 4.6.4
 - Refactor the event bindings.
 
 Compatibility: novelibre 4.6 API
+
 Based on novxlib 4.6.4
 
 ### Version 4.5.1
@@ -254,6 +282,7 @@ Based on novxlib 4.6.4
 - Automatically resize the setup window.
 
 Compatibility: novelibre 4.6 API
+
 Based on novxlib 4.6.4
 
 ### Version 4.5.0
@@ -261,6 +290,7 @@ Based on novxlib 4.6.4
 - Provide shortcuts and key bindings for Mac OS.
 
 Compatibility: novelibre 4.6 API
+
 Based on novxlib 4.6.3
 
 ### Version 4.4.3
@@ -268,6 +298,7 @@ Based on novxlib 4.6.3
 - Refactor: Change import order for a quick start.
 
 Compatibility: novelibre 4.6 API
+
 Based on novxlib 4.6.3
 
 ### Version 4.4.2
@@ -275,6 +306,7 @@ Based on novxlib 4.6.3
 - Text box discarding illegal characters.
 
 Compatibility: novelibre 4.6 API
+
 Based on novxlib 4.6.2
 
 ### Version 4.4.1
